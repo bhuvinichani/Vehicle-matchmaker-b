@@ -1,0 +1,46 @@
+# Streamlit settings for Vehicle Matchmaker.
+# Dark automotive theme with orange accents (same colours as the original project).
+
+[theme]
+base = "dark"
+primaryColor = "#FF5A1F"
+backgroundColor = "#0B0C10"
+secondaryBackgroundColor = "#15171D"
+textColor = "#F3EFE8"
+borderColor = "#2A2D35"
+baseRadius = "0.75rem"
+showWidgetBorder = true
+font = "Inter, sans-serif"
+headingFont = "Inter, sans-serif"
+headingFontWeights = [800, 800, 700, 700, 700, 700]
+
+# Fonts are bundled in static/fonts (SIL Open Font License), so the site looks the same offline.
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/inter-latin-400-normal.woff2"
+weight = 400
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/inter-latin-600-normal.woff2"
+weight = 600
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/inter-latin-700-normal.woff2"
+weight = 700
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/inter-latin-800-normal.woff2"
+weight = 800
+
+[server]
+# Serves files in the static/ folder at /app/static/... (used for the bundled Three.js file)
+enableStaticServing = true
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
